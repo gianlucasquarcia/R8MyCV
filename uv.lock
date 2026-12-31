@@ -1634,7 +1634,7 @@ wheels = [
 
 [[package]]
 name = "langgraph-cli"
-version = "0.4.43"
+version = "0.4.44"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "click" },
@@ -1644,9 +1644,9 @@ dependencies = [
     { name = "python-dotenv" },
     { name = "tomli", marker = "python_full_version < '3.11'" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/34/cd/0840c6dccf0baf6ef3688d379b353da36ecb32e02124a8ef09584a83d27b/langgraph_cli-0.4.43.tar.gz", hash = "sha256:61d03423ab598e6597d9217fe0ffd697aa9c61607adb133acfaf21a62bd1e422", size = 1117855, upload-time = "2026-11-12T16:20:00.868Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/01/45/5978998423533f4c21a6e4f835f790d88761d5e46176df7209ab09004055/langgraph_cli-0.4.44.tar.gz", hash = "sha256:79b9708da0d0b2c64efc3f434720db67a844b9788fa6b02faf508232f3d8f644", size = 1124586, upload-time = "2026-11-25T20:52:21.661Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/08/ea/290640ba6c2bff1aee61cfd7d63ed540dbcdb7914b6852150eb596446ef0/langgraph_cli-0.4.43-py3-none-any.whl", hash = "sha256:0375c7b8c9d1d72e27cdc51e82f41754a8014215e7469b96a2c626e3401daf6a", size = 98401, upload-time = "2026-11-12T16:19:59.241Z" },
+    { url = "https://files.pythonhosted.org/packages/15/80/cc087f1db946d9543e2bbce2aae855f1e396a7adde6c14332d4c95d8bcd4/langgraph_cli-0.4.44-py3-none-any.whl", hash = "sha256:7ca28bc04666b57db2dc13bfcec23da589391a04b7344bc5f14a73738d9f00d3", size = 101380, upload-time = "2026-11-25T20:52:20.687Z" },
 ]
 
 [package.optional-dependencies]
@@ -1689,7 +1689,7 @@ requires-dist = [
     { name = "langchain", specifier = ">=1.4.8" },
     { name = "langchain-ollama", specifier = ">=0.3.0" },
     { name = "langgraph", specifier = ">=1.2.24" },
-    { name = "langgraph-cli", extras = ["inmem"], specifier = ">=0.4.43" },
+    { name = "langgraph-cli", extras = ["inmem"], specifier = ">=0.4.44" },
     { name = "langgraph-sdk", specifier = ">=0.4.11" },
     { name = "pymupdf", specifier = ">=1.25" },
     { name = "streamlit", specifier = ">=1.50" },
